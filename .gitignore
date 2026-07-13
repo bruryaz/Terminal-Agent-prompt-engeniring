@@ -1,0 +1,51 @@
+# --------------------------
+# Python
+# --------------------------
+__pycache__/
+.env
+.env.*
+!.env.example
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+.python-version
+.env
+venv/
+env/
+ENV/
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/
+
+# --------------------------
+# Node / React
+# --------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log*
+.vite/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# --------------------------
+# Misc
+# --------------------------
+*.bak
+*.tmp
+ 
